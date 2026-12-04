@@ -1,0 +1,445 @@
+%PDF-1.4
+%ASCII
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R /F3 5 0 R /F4 6 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/Contents 14 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 13 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+5 0 obj
+<<
+/BaseFont /Courier-Bold /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
+endobj
+6 0 obj
+<<
+/BaseFont /Courier /Encoding /WinAnsiEncoding /Name /F4 /Subtype /Type1 /Type /Font
+>>
+endobj
+7 0 obj
+<<
+/Contents 15 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 13 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+8 0 obj
+<<
+/Contents 16 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 13 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+9 0 obj
+<<
+/Contents 17 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 13 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+10 0 obj
+<<
+/Contents 18 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 13 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+11 0 obj
+<<
+/PageMode /UseNone /Pages 13 0 R /Type /Catalog
+>>
+endobj
+12 0 obj
+<<
+/Author (Recycling Rewards Lab) /CreationDate (D:20261204192453+05'00') /Creator (anonymous) /Keywords () /ModDate (D:20261204192453+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (unspecified) /Title (Lab 7 Fuzz Testing Report) /Trapped /False
+>>
+endobj
+13 0 obj
+<<
+/Count 5 /Kids [ 4 0 R 7 0 R 8 0 R 9 0 R 10 0 R ] /Type /Pages
+>>
+endobj
+14 0 obj
+<<
+/Length 2361
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.141176 .341176 .65098 rg
+BT /F2 23 Tf 27.6 TL ET
+BT 1 0 0 1 48 783.8898 Tm (LAB 7: Fuzz Testing) Tj T* ET
+.2 .2 .2 rg
+BT /F1 12 Tf 14.4 TL ET
+BT 1 0 0 1 48 762.8898 Tm (Input validation hardening - Recycling Rewards) Tj T* ET
+.141176 .341176 .65098 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 48 716.8898 Tm (Objective) Tj T* ET
+.133333 .133333 .133333 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 701.8898 Tm (Apply property-based fuzz testing to reward calculation, collection acceptance, and pickup) Tj T* ET
+BT 1 0 0 1 48 686.8898 Tm (slot status. Harden the application against malformed, non-finite, and out-of-range values.) Tj T* ET
+.141176 .341176 .65098 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 48 666.8898 Tm (Findings and fixes) Tj T* ET
+.133333 .133333 .133333 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 651.8898 Tm (The Lab 6 behavior accepted NaN as a reward weight, accepted a negative bag count, treated) Tj T* ET
+BT 1 0 0 1 48 636.8898 Tm (infinite minutes as an open pickup slot, and raised TypeError for an unhashable material. The) Tj T* ET
+BT 1 0 0 1 48 621.8898 Tm (fixed processor validates values before calculation and consistently raises ValueError for) Tj T* ET
+BT 1 0 0 1 48 606.8898 Tm (invalid input.) Tj T* ET
+.141176 .341176 .65098 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 48 586.8898 Tm (Deliverables) Tj T* ET
+.133333 .133333 .133333 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 571.8898 Tm (processor.py is the fixed application. test_processor.py contains six Hypothesis properties) Tj T* ET
+BT 1 0 0 1 48 556.8898 Tm (for valid results, invalid materials, malformed numbers, bag counts, slot states, and boolean) Tj T* ET
+BT 1 0 0 1 48 541.8898 Tm (flags. requirements.txt lists Hypothesis and pytest.) Tj T* ET
+.141176 .341176 .65098 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 48 521.8898 Tm (Execution note) Tj T* ET
+.133333 .133333 .133333 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 506.8898 Tm (This environment lacked pytest and Hypothesis, and package installation could not reach PyPI.) Tj T* ET
+BT 1 0 0 1 48 491.8898 Tm (The Hypothesis suite is included but was not executed here. The fixed application and) Tj T* ET
+BT 1 0 0 1 48 476.8898 Tm (deterministic edge checks did run. Install requirements.txt and use the README commands to run) Tj T* ET
+BT 1 0 0 1 48 461.8898 Tm (the Hypothesis suite.) Tj T* ET
+ 
+endstream
+endobj
+15 0 obj
+<<
+/Length 2047
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.141176 .341176 .65098 rg
+BT /F2 23 Tf 27.6 TL ET
+BT 1 0 0 1 48 783.8898 Tm (Console evidence 1) Tj T* ET
+.2 .2 .2 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 753.8898 Tm (Pre-fix edge cases reproduced unsafe outputs and an uncaught exception.) Tj T* ET
+.062745 .094118 .152941 rg
+n
+48 573.8898 m
+547.2756 573.8898 l
+551.698 573.8898 555.2756 577.4674 555.2756 581.8898 c
+555.2756 711.8898 l
+555.2756 716.3122 551.698 719.8898 547.2756 719.8898 c
+48 719.8898 l
+43.5776 719.8898 40 716.3122 40 711.8898 c
+40 581.8898 l
+40 577.4674 43.5776 573.8898 48 573.8898 c
+h
+f*
+1 .384314 .34902 rg
+n
+61 703.8898 m
+61 706.0989 59.20914 707.8898 57 707.8898 c
+54.79086 707.8898 53 706.0989 53 703.8898 c
+53 701.6806 54.79086 699.8898 57 699.8898 c
+59.20914 699.8898 61 701.6806 61 703.8898 c
+f*
+1 .752941 .301961 rg
+n
+75 703.8898 m
+75 706.0989 73.20914 707.8898 71 707.8898 c
+68.79086 707.8898 67 706.0989 67 703.8898 c
+67 701.6806 68.79086 699.8898 71 699.8898 c
+73.20914 699.8898 75 701.6806 75 703.8898 c
+f*
+.215686 .788235 .462745 rg
+n
+89 703.8898 m
+89 706.0989 87.20914 707.8898 85 707.8898 c
+82.79086 707.8898 81 706.0989 81 703.8898 c
+81 701.6806 82.79086 699.8898 85 699.8898 c
+87.20914 699.8898 89 701.6806 89 703.8898 c
+f*
+BT /F3 8.5 Tf 10.2 TL ET
+.490196 .827451 .988235 rg
+BT 1 0 0 1 55 684.8898 Tm (PS> python evidence_checks.py) Tj T* ET
+BT /F4 9.2 Tf 11.04 TL ET
+.988235 .647059 .647059 rg
+BT 1 0 0 1 55 664.8898 Tm (Baseline reproduction \(pre-fix behavior\)) Tj T* ET
+1 .666667 .666667 rg
+BT 1 0 0 1 55 651.8898 Tm (FAIL reward_points: accepted malformed input -> nan) Tj T* ET
+1 .666667 .666667 rg
+BT 1 0 0 1 55 638.8898 Tm (FAIL collection_accepted: accepted negative bag count -> True) Tj T* ET
+1 .666667 .666667 rg
+BT 1 0 0 1 55 625.8898 Tm (FAIL slot_status: accepted infinite time -> open) Tj T* ET
+1 .666667 .666667 rg
+BT 1 0 0 1 55 612.8898 Tm (FAIL reward_points: crashed with TypeError: unhashable type: 'list') Tj T* ET
+1 .666667 .666667 rg
+BT 1 0 0 1 55 599.8898 Tm (0/4 checks passed) Tj T* ET
+ 
+endstream
+endobj
+16 0 obj
+<<
+/Length 2202
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.141176 .341176 .65098 rg
+BT /F2 23 Tf 27.6 TL ET
+BT 1 0 0 1 48 783.8898 Tm (Console evidence 2) Tj T* ET
+.2 .2 .2 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 753.8898 Tm (Fixed application examples and defensive rejection messages.) Tj T* ET
+.062745 .094118 .152941 rg
+n
+48 560.8898 m
+547.2756 560.8898 l
+551.698 560.8898 555.2756 564.4674 555.2756 568.8898 c
+555.2756 711.8898 l
+555.2756 716.3122 551.698 719.8898 547.2756 719.8898 c
+48 719.8898 l
+43.5776 719.8898 40 716.3122 40 711.8898 c
+40 568.8898 l
+40 564.4674 43.5776 560.8898 48 560.8898 c
+h
+f*
+1 .384314 .34902 rg
+n
+61 703.8898 m
+61 706.0989 59.20914 707.8898 57 707.8898 c
+54.79086 707.8898 53 706.0989 53 703.8898 c
+53 701.6806 54.79086 699.8898 57 699.8898 c
+59.20914 699.8898 61 701.6806 61 703.8898 c
+f*
+1 .752941 .301961 rg
+n
+75 703.8898 m
+75 706.0989 73.20914 707.8898 71 707.8898 c
+68.79086 707.8898 67 706.0989 67 703.8898 c
+67 701.6806 68.79086 699.8898 71 699.8898 c
+73.20914 699.8898 75 701.6806 75 703.8898 c
+f*
+.215686 .788235 .462745 rg
+n
+89 703.8898 m
+89 706.0989 87.20914 707.8898 85 707.8898 c
+82.79086 707.8898 81 706.0989 81 703.8898 c
+81 701.6806 82.79086 699.8898 85 699.8898 c
+87.20914 699.8898 89 701.6806 89 703.8898 c
+f*
+BT /F3 8.5 Tf 10.2 TL ET
+.490196 .827451 .988235 rg
+BT 1 0 0 1 55 684.8898 Tm (PS> python processor.py) Tj T* ET
+BT /F4 9.2 Tf 11.04 TL ET
+.654902 .952941 .815686 rg
+BT 1 0 0 1 55 664.8898 Tm (Recycling Rewards Processor - validated examples) Tj T* ET
+.654902 .952941 .815686 rg
+BT 1 0 0 1 55 651.8898 Tm (Paper rewards \(12 kg, bonus\): 48) Tj T* ET
+.654902 .952941 .815686 rg
+BT 1 0 0 1 55 638.8898 Tm (Standard collection accepted: True) Tj T* ET
+.654902 .952941 .815686 rg
+BT 1 0 0 1 55 625.8898 Tm (Morning pickup slot \(25 min, holiday\): late) Tj T* ET
+.654902 .952941 .815686 rg
+BT 1 0 0 1 55 612.8898 Tm (Rejected NaN weight: weight_kg must be a finite non-negative number) Tj T* ET
+.654902 .952941 .815686 rg
+BT 1 0 0 1 55 599.8898 Tm (Rejected Negative bags: bags must be a non-negative integer) Tj T* ET
+.654902 .952941 .815686 rg
+BT 1 0 0 1 55 586.8898 Tm (Rejected Infinite minutes: minutes_left must be a finite non-negative number) Tj T* ET
+ 
+endstream
+endobj
+17 0 obj
+<<
+/Length 2287
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.141176 .341176 .65098 rg
+BT /F2 23 Tf 27.6 TL ET
+BT 1 0 0 1 48 783.8898 Tm (Console evidence 3) Tj T* ET
+.2 .2 .2 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 753.8898 Tm (All four deterministic malformed-input checks passed after the fix. This is not a) Tj T* ET
+BT 1 0 0 1 48 739.8898 Tm (pytest/Hypothesis run.) Tj T* ET
+.062745 .094118 .152941 rg
+n
+48 546.8898 m
+547.2756 546.8898 l
+551.698 546.8898 555.2756 550.4674 555.2756 554.8898 c
+555.2756 697.8898 l
+555.2756 702.3122 551.698 705.8898 547.2756 705.8898 c
+48 705.8898 l
+43.5776 705.8898 40 702.3122 40 697.8898 c
+40 554.8898 l
+40 550.4674 43.5776 546.8898 48 546.8898 c
+h
+f*
+1 .384314 .34902 rg
+n
+61 689.8898 m
+61 692.0989 59.20914 693.8898 57 693.8898 c
+54.79086 693.8898 53 692.0989 53 689.8898 c
+53 687.6806 54.79086 685.8898 57 685.8898 c
+59.20914 685.8898 61 687.6806 61 689.8898 c
+f*
+1 .752941 .301961 rg
+n
+75 689.8898 m
+75 692.0989 73.20914 693.8898 71 693.8898 c
+68.79086 693.8898 67 692.0989 67 689.8898 c
+67 687.6806 68.79086 685.8898 71 685.8898 c
+73.20914 685.8898 75 687.6806 75 689.8898 c
+f*
+.215686 .788235 .462745 rg
+n
+89 689.8898 m
+89 692.0989 87.20914 693.8898 85 693.8898 c
+82.79086 693.8898 81 692.0989 81 689.8898 c
+81 687.6806 82.79086 685.8898 85 685.8898 c
+87.20914 685.8898 89 687.6806 89 689.8898 c
+f*
+BT /F3 8.5 Tf 10.2 TL ET
+.490196 .827451 .988235 rg
+BT 1 0 0 1 55 670.8898 Tm (PS> python evidence_checks.py) Tj T* ET
+BT /F4 9.2 Tf 11.04 TL ET
+.654902 .952941 .815686 rg
+BT 1 0 0 1 55 650.8898 Tm (PASS reward_points: rejected malformed input \(weight_kg must be a finite non-negative) Tj T* ET
+.654902 .952941 .815686 rg
+BT 1 0 0 1 55 637.8898 Tm (number\)) Tj T* ET
+.654902 .952941 .815686 rg
+BT 1 0 0 1 55 624.8898 Tm (PASS collection_accepted: rejected malformed input \(bags must be a non-negative integer\)) Tj T* ET
+.654902 .952941 .815686 rg
+BT 1 0 0 1 55 611.8898 Tm (PASS slot_status: rejected malformed input \(minutes_left must be a finite non-negative) Tj T* ET
+.654902 .952941 .815686 rg
+BT 1 0 0 1 55 598.8898 Tm (number\)) Tj T* ET
+.654902 .952941 .815686 rg
+BT 1 0 0 1 55 585.8898 Tm (PASS reward_points: rejected malformed input \(unknown material\)) Tj T* ET
+.654902 .952941 .815686 rg
+BT 1 0 0 1 55 572.8898 Tm (4/4 checks passed) Tj T* ET
+ 
+endstream
+endobj
+18 0 obj
+<<
+/Length 1817
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.141176 .341176 .65098 rg
+BT /F2 23 Tf 27.6 TL ET
+BT 1 0 0 1 48 783.8898 Tm (Console evidence 4) Tj T* ET
+.2 .2 .2 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 753.8898 Tm (Hypothesis suite invocation. pytest was unavailable in the environment; the test source is) Tj T* ET
+BT 1 0 0 1 48 739.8898 Tm (included for execution after installing requirements.) Tj T* ET
+.062745 .094118 .152941 rg
+n
+48 611.8898 m
+547.2756 611.8898 l
+551.698 611.8898 555.2756 615.4674 555.2756 619.8898 c
+555.2756 697.8898 l
+555.2756 702.3122 551.698 705.8898 547.2756 705.8898 c
+48 705.8898 l
+43.5776 705.8898 40 702.3122 40 697.8898 c
+40 619.8898 l
+40 615.4674 43.5776 611.8898 48 611.8898 c
+h
+f*
+1 .384314 .34902 rg
+n
+61 689.8898 m
+61 692.0989 59.20914 693.8898 57 693.8898 c
+54.79086 693.8898 53 692.0989 53 689.8898 c
+53 687.6806 54.79086 685.8898 57 685.8898 c
+59.20914 685.8898 61 687.6806 61 689.8898 c
+f*
+1 .752941 .301961 rg
+n
+75 689.8898 m
+75 692.0989 73.20914 693.8898 71 693.8898 c
+68.79086 693.8898 67 692.0989 67 689.8898 c
+67 687.6806 68.79086 685.8898 71 685.8898 c
+73.20914 685.8898 75 687.6806 75 689.8898 c
+f*
+.215686 .788235 .462745 rg
+n
+89 689.8898 m
+89 692.0989 87.20914 693.8898 85 693.8898 c
+82.79086 693.8898 81 692.0989 81 689.8898 c
+81 687.6806 82.79086 685.8898 85 685.8898 c
+87.20914 685.8898 89 687.6806 89 689.8898 c
+f*
+BT /F3 8.5 Tf 10.2 TL ET
+.490196 .827451 .988235 rg
+BT 1 0 0 1 55 670.8898 Tm (PS> python -m pytest -q test_processor.py) Tj T* ET
+BT /F4 9.2 Tf 11.04 TL ET
+.988235 .647059 .647059 rg
+BT 1 0 0 1 55 650.8898 Tm (C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1203-760-0_26.1203.760.0_x64) Tj T* ET
+.988235 .647059 .647059 rg
+BT 1 0 0 1 55 637.8898 Tm (__3k8sg7r9htsxt\\dependencies\\python\\python.exe: No module named pytest) Tj T* ET
+ 
+endstream
+endobj
+xref
+0 19
+0000000000 65535 f 
+0000000061 00000 n 
+0000000122 00000 n 
+0000000229 00000 n 
+0000000341 00000 n 
+0000000546 00000 n 
+0000000656 00000 n 
+0000000761 00000 n 
+0000000966 00000 n 
+0000001171 00000 n 
+0000001376 00000 n 
+0000001582 00000 n 
+0000001652 00000 n 
+0000001943 00000 n 
+0000002028 00000 n 
+0000004441 00000 n 
+0000006540 00000 n 
+0000008794 00000 n 
+0000011133 00000 n 
+trailer
+<<
+/ID 
+[<0f439b86d1c9f220193553626eb4506e><0f439b86d1c9f220193553626eb4506e>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 12 0 R
+/Root 11 0 R
+/Size 19
+>>
+startxref
+13002
+%%EOF
