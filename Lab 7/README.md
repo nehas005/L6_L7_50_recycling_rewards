@@ -9,7 +9,7 @@ This lab applies property-based testing with Hypothesis to the recycling rewards
 - `requirements.txt` - test dependencies.
 - `evidence_checks.py` - deterministic edge-case reproduction and fixed checks.
 - `Lab_7_FuzzTesting_Report.pdf` - report with the real console screenshots.
-- `evidence/` - original console screenshots.
+- `processor_output.png`, `evidence_checks.png`, `pytest_output.png` - original console screenshots.
 
 ## Run
 
